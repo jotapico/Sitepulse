@@ -1,0 +1,38 @@
+.trust {
+  background: var(--ink);
+  color: var(--bone);
+  padding: 26px 0;
+}
+
+.trust-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.trust p {
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8A93A3;
+  font-weight: 600;
+}
+
+.trust-logos {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.trust-logos span {
+  font-family: var(--ff-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #E7E9EC;
+  opacity: 0.85;
+}

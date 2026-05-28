@@ -1,0 +1,37 @@
+.outcomes {
+  background: var(--emerald);
+  color: var(--bone);
+}
+
+.out-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.out .num {
+  font-family: var(--ff-display);
+  font-weight: 800;
+  font-size: clamp(2.8rem, 6vw, 4rem);
+  line-height: 1;
+  color: var(--lime);
+}
+
+.out p {
+  color: #cfe6dc;
+  margin-top: 8px;
+}
+
+.out .src {
+  font-size: 0.72rem;
+  color: #8fbaa9;
+  margin-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .out-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

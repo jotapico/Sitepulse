@@ -1,0 +1,60 @@
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.test {
+  background: var(--white);
+  border: 1px solid var(--gray-line);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.test .stars {
+  color: var(--lime-deep);
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.test blockquote {
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.test .who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.test .av {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--emerald);
+  color: var(--bone);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-family: var(--ff-display);
+  flex-shrink: 0;
+}
+
+.test .who b {
+  display: block;
+  font-size: 0.92rem;
+}
+
+.test .who span {
+  font-size: 0.82rem;
+  color: var(--gray);
+}
+
+@media (max-width: 880px) {
+  .test-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,35 @@
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.why {
+  padding: 6px 4px;
+}
+
+.why .ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: var(--lime);
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+.why h3 {
+  font-size: 1.12rem;
+  margin-bottom: 8px;
+}
+
+.why p {
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+}
+
+@media (max-width: 760px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

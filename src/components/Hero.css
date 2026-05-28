@@ -1,0 +1,168 @@
+.hero {
+  padding: clamp(56px, 8vw, 104px) 0 clamp(48px, 6vw, 80px);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  right: -12%;
+  top: -20%;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(199, 249, 75, 0.55),
+    rgba(199, 249, 75, 0) 62%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 54px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  font-weight: 800;
+  margin: 18px 0 22px;
+}
+
+.hero h1 .hl {
+  position: relative;
+  white-space: nowrap;
+}
+
+.hero h1 .hl::after {
+  content: '';
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: 6px;
+  height: 0.34em;
+  background: var(--lime);
+  z-index: -1;
+  border-radius: 3px;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 30px 0 22px;
+}
+
+.hero-micro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gray);
+  font-size: 0.92rem;
+}
+
+.hero-micro svg {
+  flex: none;
+}
+
+/* Audit Card */
+.audit-card {
+  background: var(--ink);
+  color: var(--bone);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+  transform: rotate(1.4deg);
+}
+
+.audit-card .ac-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.ac-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--lime);
+  font-weight: 700;
+}
+
+.ac-score {
+  font-family: var(--ff-display);
+  font-weight: 800;
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.ac-score small {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.ac-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid #ffffff1a;
+}
+
+.ac-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  flex: none;
+}
+
+.pill-high {
+  background: #ff6b5b;
+  color: #2a0905;
+}
+
+.pill-mid {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.pill-low {
+  background: #7c879a;
+  color: #0a0d12;
+}
+
+.ac-row span.txt {
+  font-size: 0.9rem;
+  color: #d7d9de;
+}
+
+@media (max-width: 880px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .audit-card {
+    transform: none;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+  .hero-grid {
+    display: block;
+  }
+  .hero h1 .hl {
+    white-space: normal;
+  }
+  .audit-card.reveal.in {
+    margin-top: 1.51rem;
+  }
+}

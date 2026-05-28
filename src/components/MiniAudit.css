@@ -1,0 +1,65 @@
+.mini-audit {
+  background: var(--bone-deep);
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.mini-audit h2 {
+  margin: 14px 0 16px;
+}
+
+.mini-form {
+  background: var(--white);
+  border: 1px solid var(--gray-line);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-fields label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-fields input {
+  padding: 14px 16px;
+  border: 1.5px solid var(--gray-line);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 52px;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.form-fields input:focus {
+  border-color: var(--emerald);
+}
+
+.form-fields .btn {
+  margin-top: 6px;
+  width: 100%;
+}
+
+.form-note {
+  font-size: 0.78rem;
+  color: var(--gray);
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .mini-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
